@@ -1,0 +1,1 @@
+# unwanted-cookies-cleaner-chrome-extension
